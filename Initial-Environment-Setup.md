@@ -48,6 +48,20 @@ Enable-ADAccount yourname-adm
 Add-ADGroupMember -Identity "Domain Admins" - Members yourname-adm
 ```
 
+### Configure mgmt01
+
+In this environment, mgmt01 is a Windows Server with a GUI that will be used to remotely manage the Server Core systems on the domain.
+
+Using `sconfig`, configure the network settings and join mgmt01 to the domain.
+
+Then, install Remote Server Administration Tools on mgmt01 for ADDS, DNS Server, DHCP Server, and File Services.
+
+Add ad01 to the list of managed servers.
+
+### Configure DNS
+
+A forward lookup zone will automatically be created with DNS named the yourname.local. Be sure to create a Reverse Lookup Zone for the LAN network. 
+
 ## Interesting Terms/Topics
 
 ### Distributed Systems
