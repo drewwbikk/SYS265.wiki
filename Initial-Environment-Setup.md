@@ -93,4 +93,10 @@ Distributed systems generally fall into one of four basic models:
 
 ### Containerization
 
+_Containerization_ involves encapsulating or packaging software/code and all of its dependencies so it can run consistently on any infrastructure.
+
+Containerization allows developers to deploy applications faster. Code is traditionally developed in a specific computing environment, and when transferred to a new location, there are often bugs and errors. Containerization can eliminate this problem by bundling application code with its dependencies like configuration files and libraries required for it to run. This package of software is then abstracted away from the host operating system, making it portable. 
+
+* Source: [Containerization](https://www.ibm.com/cloud/learn/containerization)
+
 ### Dev Ops / Agile Operations
