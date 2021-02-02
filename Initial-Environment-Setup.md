@@ -26,6 +26,28 @@ Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 Install-ADDSForest -DomainName yourname.local
 ```
 
+### Add Initial Users to Domain
+
+You will want to add two users: `yourname` and `yourname-adm`. `yourname` will be the account you use normally on the domain, while `yourname-adm` will be the account that is a Domain Admin, and you will use that account's credentials when it is necessary to perform tasks that need administrator permissions. **Do not use your -adm account when you don't need to.** While staying logged on to your -adm account unnecessarily can be a security risk depending on how your environment is setup, the bigger risk is making accidental changes to the domain that either cannot be reversed, or will take an exorbitant amount of time to fix. The simple separation of your administrator privileges can help prevent issues like these.
+
+* Create the User
+```powershell
+# Create the accounts
+New-ADUser yourname
+New-ADUser yourname-adm
+
+# Set the passwords for the accounts
+Set-ADAccountPassword -Identity yourname
+Set-ADAccountPassword -Identity yourname-adm
+
+# Enable the accounts (Note: You can only do this after setting the password)
+Enable-ADAccount yourname
+Enable-ADAccount yourname-adm
+
+# Add the -adm account to the Domain Admins group
+Add-ADGroupMember -Identity "Domain Admins" - Members yourname-adm
+```
+
 ## Interesting Terms/Topics
 
 ### Distributed Systems
