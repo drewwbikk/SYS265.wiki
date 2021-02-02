@@ -19,7 +19,7 @@ In this environment, ad01 is running Windows Server Core. This means that there 
 * Configure Network Services using `sconfig` command
 * Add ADDS (Active Directory Domain Services) role to ad01
 ```powershell
-Install-WindowsFeature AD-Domain-Services -IncludeManagementToold
+Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 ```
 * Install the Forest
 ```powershell
