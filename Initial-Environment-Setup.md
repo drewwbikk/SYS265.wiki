@@ -102,4 +102,4 @@ Containerization allows developers to deploy applications faster. Code is tradit
 ### DevOps Process Flow
 
 The DevOps process flow revolves around agility and automation. Each phase focuses on closing the loop between development and operations. Below is a visualization of this process flow.
-[image](https://user-images.githubusercontent.com/70914096/106542452-df2ad200-64d1-11eb-8215-39d9741523b4.png)
+![image](https://user-images.githubusercontent.com/70914096/106542452-df2ad200-64d1-11eb-8215-39d9741523b4.png)
