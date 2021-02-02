@@ -103,3 +103,25 @@ Containerization allows developers to deploy applications faster. Code is tradit
 
 The DevOps process flow revolves around agility and automation. Each phase focuses on closing the loop between development and operations. Below is a visualization of this process flow.
 ![image](https://user-images.githubusercontent.com/70914096/106542452-df2ad200-64d1-11eb-8215-39d9741523b4.png)
+
+#### Continuous Development
+
+This is an umbrella term that describes the development process for clients. It involves continuous integration, continuous testing, continuous delivery, and continuous deployment. 
+
+#### Continuous Integration (CI)
+
+This is a software development practice where developers regularly merge their code changes into a shared repository where those changes are automatically tested. This ensures that the most up-to-date and validated code is always readily available. It also helps by allowing multiple developers to work on the same source code rather than waiting to integrate separate sections of code before release.
+
+#### Continuous Testing
+
+This is a verification process that allows developers to ensure that code actually works the way it was intended to in a live environment. 
+
+#### Continuous Delivery (CD)
+
+CD is the next step after CI. Changes are automatically built, tested, and packaged for release, so changes can be released at the click of a button.
+
+#### Continuous Deployment
+
+Continuous Deployment is the fully-automated version of Continuous Delivery (CD). With continuous deployment, all validated changes are automatically released to users. This eliminates the need for scheduled releases and can accelerate the feedback loop. In order for this to work well, organizations need to have a rigorous and reliable automated testing environment. Until then, CI and CD are recommended.
+
+* Source: [DevOps Process Flow](https://www.lucidchart.com/blog/devops-process-flow)
