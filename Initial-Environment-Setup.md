@@ -66,6 +66,31 @@ A forward lookup zone will automatically be created with DNS named the yourname.
 
 ### Distributed Systems
 
+A _distributed system_ is a system whose components are located on different networked computers, which communicate and coordinate their actions by passing messages to one another from any system.
+* Source: [Distributed Computing](https://en.wikipedia.org/wiki/Distributed_computin)
+
+There are two general ways that distributed systems function: 
+1. Each node works toward performing a common task and the end-user views results as one cohesive unit. 
+2. Each node has its own end-user and the nodes share resources or communication services.
+
+There are many benefits of implementing distributed systems.
+* **Horizontal Scalability**-Since each individual node is generally independent of another, it is easy and inexpensive to add more nodes.
+* **Reliability**-Distributed systems often are redundant. They can be made up of hundreds or thousands of nodes that are working together, and a single node failure generally does not cause interruptions of service. 
+* **Performance**-Workload can be split between nodes on a distributed system, so they can be very efficient for paralleled tasks.
+
+There are also some challenges of distributed systems.
+* **Scheduling**-Distributed systems can sometimes have underutilized hardware when schedulers for tasks reach their limits. 
+* **Latency**-The wider a system is distributed, the more latency there will be with communications.
+* **Observability**-Gathering and monitoring hardware usage metrics for large distributed systems can be a significant challenge.
+
+Distributed systems generally fall into one of four basic models:
+1. **Client-server**-Clients contact the server for data, then format it and display it to the end-user.
+2. **Three-tier**-Information about the client is stored in a middle tier rather than on the client to simplify application deployment (this is common for web applications).
+3. **_n_-tier**-Used when an application or server needs to forward requests to additional enterprise services on the network.
+4. **Peer-to-peer**-There are no additional machines used to provide services or manage resources. Responsibilities are uniformly distributed between peers, which can serve as either the client or the server.
+
+* Source: [What is a Distributed System](https://blog.stackpath.com/distributed-system/)
+
 ### Containerization
 
 ### Dev Ops / Agile Operations
