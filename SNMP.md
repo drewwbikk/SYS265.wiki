@@ -76,19 +76,23 @@ This will listen for SNMP packets on that machine.
 
 # Interesting Terms/Topics
 
-## Term 1
+## Community String
+
+A community string is like a user ID or password that allows access to a device's statistics. When sending an SNMP request, the community string will be sent along with it, and if the string is correct, the device will respond with the requested information. 
+
+Community strings are public! They should not be considered a security feature, and they are sent over the network via plain text.
+
+SNMP v1 and v2 use Community strings, where SNMPv3 uses username/password authentication, along with an encryption key. 
+
+* Source: [What is an "SNMP Community String"](https://www.paessler.com/whatisansnmpcommunitystring)
+
+## SNMP Traps
 
 Stuff
 
 * Source: 
 
-## Term 2
-
-Stuff
-
-* Source: 
-
-## Term 3
+## Object Identifiers (OID)
 
 Stuff
 
