@@ -73,3 +73,23 @@ You can capture SNMP packets using tcpdump. It will display the community string
 sudo tcpdump -i ens192 port 161 -c10 -AAA
 ```
 This will listen for SNMP packets on that machine. 
+
+# Interesting Terms/Topics
+
+## Term 1
+
+Stuff
+
+* Source: 
+
+## Term 2
+
+Stuff
+
+* Source: 
+
+## Term 3
+
+Stuff
+
+* Source: 
