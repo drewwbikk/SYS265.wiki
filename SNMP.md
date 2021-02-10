@@ -88,11 +88,19 @@ SNMP v1 and v2 use Community strings, where SNMPv3 uses username/password authen
 
 ## SNMP Traps
 
-Stuff
+SNMP Traps are most frequently used as alert messages. For instance, a Trap might report when a device is overheating. Traps are used to inform an SNMP manager when a significant event occurs at the Agent level.
 
-* Source: 
+What makes Traps unique from other messages is that they are triggered instantaneously by an agent, rather than waiting for a status request from the SNMP manager. 
 
-## Object Identifiers (OID)
+There are two different methods used to encode alarm data in SNMP Traps. 
+
+* Granular Traps: These each have a unique Object Identifier (OID) number so that SNMP managers can distinguish them from one another. 
+
+* Payloads: These are configured to contain information about the alerts as payloads. These types will generally all use the same OID. 
+
+* Source: [SNMP Traps Explained](https://www.pcwdld.com/snmp-trap)
+
+## Object Identifiers (OID) / Management Information Base (MIB)
 
 Stuff
 
