@@ -100,8 +100,14 @@ There are two different methods used to encode alarm data in SNMP Traps.
 
 * Source: [SNMP Traps Explained](https://www.pcwdld.com/snmp-trap)
 
-## Object Identifiers (OID) / Management Information Base (MIB)
+## Object Identifiers (OID)
 
-Stuff
+An OID in SNMP is an address used to uniquely identify managed devices  and their statuses. For example, there is a specific OID for the temperature of system A in your network. It helps with organization on large enterprise networks.
 
-* Source: 
+An OID is a string of numbers, and it might look like this:
+
+1.3.6.1.4.1.2682.1.4.4.1.1.99.1.1.6
+
+The first part of the OID (1.3.6.1.4.1) will look the same for every device. Following that, the next section is the device manufacturer. The following sections are all different organization types from the manufacturer.
+
+* Source: [SNMP OID: Introduction for Industry Professionals](https://www.dpstele.com/snmp/what-does-oid-network-elements.php)
