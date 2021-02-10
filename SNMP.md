@@ -46,3 +46,30 @@ Add port 161/udp or snmp service to the firewall
 firewall-cmd --add-service=snmp --permanent
 firewall-cmd --reload
 ```
+
+## Install SNMP on Windows Server
+
+Add the SNMP Feature on the desired windows server.
+
+If you have a management server, add the SNMP remote management feature to the management server.
+
+Use Computer Management to configure SNMP. 
+
+You may need to add Remote Computer Management to Firewall.
+
+If so, open a PowerShell session on the remote server, and use the following command:
+```powershell
+Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True
+```
+
+In Computer Manager, Navigate to Services and Applications, Services, and then edit the properties of SNMP Service. 
+
+Add your community string to accepted communities, and add the server you installed snmp server onto under Accept SNMP packets. 
+
+## Capturing SNMP Packets
+
+You can capture SNMP packets using tcpdump. It will display the community string in plaintext. 
+```
+sudo tcpdump -i ens192 port 161 -c10 -AAA
+```
+This will listen for SNMP packets on that machine. 
