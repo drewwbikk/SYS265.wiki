@@ -36,3 +36,13 @@ group myROGroup v2c myNetwork
 view all included .1 80
 access myROGroup "" any noauth exact all none none
 ```
+Start and enable the snmpd service.
+```
+sudo systemctl start snmpd
+sudo systemctl enable snmpd
+```
+Add port 161/udp or snmp service to the firewall
+```
+firewall-cmd --add-service=snmp --permanent
+firewall-cmd --reload
+```
