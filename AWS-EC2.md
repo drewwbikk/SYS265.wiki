@@ -43,3 +43,7 @@ Open a PowerShell window where the downloaded key is, and paste the copied comma
 ![image](https://user-images.githubusercontent.com/70914096/109095381-9c7fa280-76e9-11eb-90bc-65707d1803f2.png)
 
 After installing and configuring a web server, using services like Apache or Python, navigate to the public IP address or public DNS found on the Instance Dashboard, and be sure to use the port configured in the security group. 
+
+## Reflection
+
+Navigating AWS and EC2 was familiar for me. In my SYS-255 class, I did my final project on creating and managing a web server on EC2. Therefore, I already had experience in this environment. In my project, I used an Apache server. So, the most troubling part was installing Python3.8 and starting the web server. CentOS8 ships with Python3.6 out of the box, and I followed multiple guides to install Python3.8 before finding the correct way (`sudo yum install python38` works well). Installing Server 2019 was also quite easy for me, since it was very similar when creating the instance and configuring the security group. However, I did find it interesting how AWS handles giving the Administrator password. You have to wait at least four minutes after creating the instance to get the password, and you need to supply your private key to decrypt the password. However, this is clearly explained in the creation process of the instance. Overall, I enjoy using AWS EC2; it's an accessible way to create servers on cloud computing. 
