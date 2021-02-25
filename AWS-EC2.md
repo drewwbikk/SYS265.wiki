@@ -12,7 +12,7 @@ Select the t2.micro instance type for a free-tier eligible option. Otherwise, se
 
 After selecting the instance type, Review & Launch the instance.
 
-![image](https://user-images.githubusercontent.com/70914096/109095201-4a3e8180-76e9-11eb-8aad-d4417757c27c.png)
+![image](https://user-images.githubusercontent.com/70914096/109095460-c5079c80-76e9-11eb-863e-f7807a50e5b2.png)
 
 **A key pair will need to be created.** A prompt will appear to create a key pair. Name the key pair and download the private key. 
 
@@ -36,9 +36,9 @@ Save, and navigate back to the Instances section of the EC2 Dashboard.
 
 On the Instance Dashboard, select Connect and copy the example SSH Client command.
 
-![image](https://user-images.githubusercontent.com/70914096/109095342-84a81e80-76e9-11eb-97bc-015abc6d3ae0.png)
+![image](https://user-images.githubusercontent.com/70914096/109095506-df417a80-76e9-11eb-8f86-726af72f561a.png)
 
-Open a PowerShell window where the downloaded key is, and paste the copied command. The user that is used for SSH is named "ec2-user", not "centos" like the screenshot above.
+Open a PowerShell window where the downloaded key is, and paste the copied command. Note that the user for SSH is "ec2-user".
 
 ![image](https://user-images.githubusercontent.com/70914096/109095381-9c7fa280-76e9-11eb-90bc-65707d1803f2.png)
 
