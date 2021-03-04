@@ -1,3 +1,5 @@
+#Ubuntu
+
 ## Networking on Ubuntu
 
 First, create a backup of the config file: 
@@ -42,3 +44,59 @@ PermitRootLogin no
 ```
 
 `sudo systemctl restart sshd`
+
+## Adding a sudo User
+
+Adding a sudo user in Ubuntu is similar to RHEL. However, the admin groups are different.
+
+To add a sudo user, use the following commands: 
+
+```
+sudo adduser <username>
+usermod -aG sudo <username>
+```
+
+Some guides may suggest adding the user to the "admin" group instead. They are functionally the same, but the admin group is only supported still for backwards compatibility.
+
+# Docker
+
+## Installing Docker
+
+Follow steps 1-3 on [this guide](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04).
+
+## Installing Docker Compose
+
+Follow step 1 on [this guide](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04).
+
+## Helpful Docker Commands
+
+`sudo usermod -aG docker <username>` This adds the user to the docker group, which allows them to use docker commands. 
+
+`docker version` This command is helpful to verify that docker is installed and checking which version is installed.
+
+`docker-compose --version` This command is helpful to verify that docker-compose is installed and checking which version is installed.
+
+`docker run` Run a command in a new container
+
+Helpful Options for `docker run`
+
+* `--detach, -d` This runs the container in the background and prints the container ID.
+
+* `--publish, -p` This publishes the container's port(s) to the host.
+
+* `--interactive, -i` This keeps STDIN (standard input) running even if it's not attached.
+
+* `--tty , -t` This attaches a TTY (pseudo terminal); it connects a user's "terminal" with the stin and stdout stream commonly through a shell.
+
+     * Note: `-i` ad `-t` are commonly used together when running interactive mode, since in the case of the shell, you'd want to be able to issue commands and read the output. 
+
+* `--publish, -P` This publishes all exposed ports to random ports. 
+
+`docker images` This shows the top level docker images, their repository and tags, and their size.
+
+`docker ps` This lists the containers.
+
+`docker stop` This stops a container.
+
+# Reflection
+
