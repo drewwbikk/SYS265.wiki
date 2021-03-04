@@ -30,3 +30,15 @@ If the configuration is accepted, it is ready to be applied. To apply the settin
 ## Set the Hostname
 
 `hostnamectl set-hostname <new hostname>`
+
+## Disable Root SSH
+
+`sudo vi /etc/ssh/sshd_config`
+
+```
+# Authentication: 
+
+PermitRootLogin no
+```
+
+`sudo systemctl restart sshd`
