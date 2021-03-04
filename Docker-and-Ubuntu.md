@@ -19,6 +19,14 @@ ethernets:
 version: 2
 ```
 
+Then, use this command to validate the configuration:
+
+`sudo netplan try`
+
+If the configuration is accepted, it is ready to be applied. To apply the settings, use the following command:
+
+`sudo netplan apply`
+
 ## Set the Hostname
 
 `hostnamectl set-hostname <new hostname>`
