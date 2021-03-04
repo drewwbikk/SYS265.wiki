@@ -23,9 +23,9 @@ Create a [docker-compose.yml](https://github.com/drewwbikk/SYS265/blob/main/dock
 
 The key things in this docker-compose file to note are:
 
-ports: `8080:80` is the configuration that redirects port 8080 when browsing to the server to 80 when connected to the host. 
+* ports: `8080:80` is the configuration that redirects port 8080 when browsing to the server to 80 when connected to the host. 
 
-database username and password: create a database username and password and use them at `<DATABASE USERNAME>` and `<DATABASE PASSWORD>`
+* database username and password: create a database username and password and use them at `<DATABASE USERNAME>` and `<DATABASE PASSWORD>`
 
 To start the application, use the following command: 
 
