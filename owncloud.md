@@ -1,5 +1,20 @@
 ## Installation Guide
 
+Network Configuration: 
+
+```yaml
+network:
+ethernets:
+ ens160:
+  dhcp4: no
+  addresses:
+  - 10.0.5.12/24
+  gateway4: 10.0.5.2
+  nameservers:
+   addresses: [10.0.5.5]
+version: 2
+```
+
 First, create a directory to store the necessary files. 
 
 `mkdir my_owncloud`
