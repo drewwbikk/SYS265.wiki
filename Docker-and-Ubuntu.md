@@ -100,3 +100,8 @@ Helpful Options for `docker run`
 
 # Reflection
 
+This lab was really interesting to go through. Before Champlain, I have had almost no exposure to Linux, and SYS255 and SEC260 opened me up to the world of Linux and RHEL distros, like CentOS. This lab was the first time I was using the Ubuntu kernel, and Ubuntu Server. It was interesting to go through the setup process, like configuring networking and the hostname, because it showed me how generally, Linux distros are related but not the same. I've used a couple of other Linux distros in SEC350, and I've found the same thing. While command syntax and specific configuration files are different, they are similar in where they are housed, the structure of commands, and what the commands accomplish. 
+
+The best thing to do when you have to learn a new Linux distro is to just play around with it. Google is your friend. Find what other users like and don't like, and don't be surprised if you think the way distro B does something (like network config) is terrible compared to distro A, if you're accustomed to distro A. However, you will find that each distro has its own purpose, and some things will work better on one distro than another.
+
+On top of this, I found containerization to just be generally interesting. I knew that it existed, and have used portable executables before but never really understood what purpose containers serve until the lecture and lab. There are definitely many benefits to using containerization and encapsulation and I am excited to see more real life applications. 
