@@ -54,4 +54,4 @@ The first `sed` command will remove the `#` in front of `PermitRootLogin` if the
 
 The second `sed` command will change `PermitRootLogin yes` to `PermitRootLogin no`. If it is already no, nothing will be changed. 
 
-The sed commands will also create a temporary backup file just in case there is an issue with changing the config file, so the config file can be easily recovered. 
+The `sed` commands will also create a temporary backup file just in case there is an issue with changing the config file, so the config file can be easily recovered. 
