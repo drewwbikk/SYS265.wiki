@@ -15,4 +15,6 @@
 [[Docker and Ubuntu]]
 
 [[owncloud]]
+
+[[Git and Secure SSH]]
 ***
