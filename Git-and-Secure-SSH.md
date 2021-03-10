@@ -36,7 +36,7 @@ Run the setup. Git will be installed and can then be run on Windows.
 
 To create an RSA keypair:
 
-`ssh-keygen -t rsa -C "<name>"` Ex: `ssh-keygen -t rsa -C "sys265"
+`ssh-keygen -t rsa -C "<name>"` Ex: `ssh-keygen -t rsa -C "sys265"`
 
 It will prompt for which file to save the key, leave this blank.
 
