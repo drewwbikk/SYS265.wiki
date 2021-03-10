@@ -32,7 +32,7 @@ Visit [this page](git-scm.com/download/win) and download the Git for Windows Set
 
 Run the setup. Git will be installed and can then be run on Windows.
 
-## SSH
+## Secure SSH and Keys
 
 To create an RSA keypair:
 
@@ -42,6 +42,16 @@ It will prompt for which file to save the key, leave this blank.
 
 You can choose to enter a password, but it is optional. 
 
-## Keys
+A useful thing to do is add the public key to your Git repo, and push it to Github. This will allow you to use one private key and pull down the public key onto machines that you want to be able to SSH into securely. 
 
-Stuff
+I have created a [script](https://github.com/drewwbikk/SYS265/blob/main/linux/centos7/secure-ssh.sh) that, when run, will create an SSH user on a Linux machine and pull the keypair from the cloned GitHub. After that, it will then disable root SSH to increase security. Then, you can use the private key to SSH into any Linux machine that this script is ran on.
+
+In this script, I am creating the user and home directory, pulling from `$1` parameter. After that, I am copying the public key from my cloned repo location. It is important to clone your own repo and change the name of the user and repo first, to customize for your own git repo keys. 
+
+Then, after fixing file permissions and owners, the `sed` commands change `PermitRootLogin` in `/etc/ssh/sshd_config`.
+
+The first `sed` command will remove the `#` in front of `PermitRootLogin` if there is one.
+
+The second `sed` command will change `PermitRootLogin yes` to `PermitRootLogin no`. If it is already no, nothing will be changed. 
+
+The sed commands will also create a temporary backup file just in case there is an issue with changing the config file, so the config file can be easily recovered. 
