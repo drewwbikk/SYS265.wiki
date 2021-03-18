@@ -17,4 +17,6 @@
 [[owncloud]]
 
 [[Git and Secure SSH]]
+
+[[Automation and Ansible]]
 ***
