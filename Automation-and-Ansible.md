@@ -32,6 +32,21 @@ Configure networking and create a `deployer` account with sudo privileges. Note:
 
 Configure networking and create a `deployer` account with Administrator privilegs. Note: the password for the `deployer` account must be the same on all machines.
 
+Ensure the OpenSSH service is installed and running. If it is not installed, use the following Powershell commands to install it:
+
+```powershell
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+```
+
+If, when logging in over SSH into the Windows machine, you get a normal command prompt instead of Powershell, use the following commands in Powershell to change the ssh shell to powershell:
+
+```powershell
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+```
+
 ## Ansible Playbooks
 
 Create the following directory structure:
