@@ -1,5 +1,7 @@
 ## Installing Ansible
 
+Create a `deployer` account with sudo privileges to use ansible with.
+
 To install Ansible: `sudo apt install ansible sshpass python3-paramiko`
 
 Use `ansible --version` to check that Ansible is installed.
@@ -22,15 +24,79 @@ Then, use `ssh-copy-id` to copy the public key to the other hosts to allow SSH.
 
 Now, you can ssh into your remote machines temporarily without entering a password. 
 
-``
-
 ### Linux
+
+Configure networking and create a `deployer` account with sudo privileges. Note: the password for the `deployer` account must be the same on all machines.
 
 ### Windows
 
+Configure networking and create a `deployer` account with Administrator privilegs. Note: the password for the `deployer` account must be the same on all machines.
+
 ## Ansible Playbooks
 
+Create the following directory structure:
+```
+~/ansible/
+    ansible.cfg
+    inventory.txt
+    roles/
+```
+
+In **LINK**`ansible.cfg`, set all configurations to default except `host_key_checking`, which will be `false`
+
+```
+[defaults]
+host_key_checking = false
+```
+
+Add hosts and host types to **LINK**`inventory.txt`. Ex:
+
+```
+[apache]
+ansible1-andrew
+[webmin]
+ansible2-andrew
+[windows]
+mgmt01-andrew
+wks01-andrew
+[windows:vars]
+ansible_shell_type=powershell
+```
+
+This has host groups apache, webmin, and windows. windows:vars type specifies to use Powershell for commands.
+
 ### Webmin
+
+To install webmin to the webmin host types using ansible, use the following command to get webmin:
+
+`ansible-galaxy install semuadmin.webmin -p roles/`
+
+Then, create the **LINK**`webmin.yml` playbook:
+
+```
+---
+- name: webmin
+  hosts: webmin
+  become: true
+  vars:
+    install_utilities: false
+    firewalld_enable: true
+  roles:
+  - semuadmin.webmin
+  
+  tasks:
+  - name: add firewall rule
+    firewalld:
+      port:10000/tcp
+      permanent: true
+      state: enabled
+```
+
+The task at the bottom will deal with the role not properly dealing with CentOS 8 firewall.
+
+Execute the playbook with `ansible-playbook -i inventory.txt roles/webmin.yml`
+
+Then, once finished, webmin will be installed on the webmin host types and can be navigated to at `hostname:10000`.
 
 ### Apache
 
