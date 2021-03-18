@@ -57,14 +57,14 @@ Create the following directory structure:
     roles/
 ```
 
-In **LINK**`ansible.cfg`, set all configurations to default except `host_key_checking`, which will be `false`
+In [ansible.cfg](https://github.com/drewwbikk/SYS265/blob/main/ansible/ansible.cfg), set all configurations to default except `host_key_checking`, which will be `false`
 
 ```
 [defaults]
 host_key_checking = false
 ```
 
-Add hosts and host types to **LINK**`inventory.txt`. Ex:
+Add hosts and host types to [inventory.txt](https://github.com/drewwbikk/SYS265/blob/main/ansible/inventory.txt). Ex:
 
 ```
 [apache]
@@ -86,7 +86,7 @@ To install webmin to the webmin host types using ansible, use the following comm
 
 `ansible-galaxy install semuadmin.webmin -p roles/`
 
-Then, create the **LINK**`webmin.yml` playbook:
+Then, create the [webmin.yml](https://github.com/drewwbikk/SYS265/blob/main/ansible/roles/webmin.yml) playbook:
 
 ```
 ---
@@ -119,7 +119,7 @@ To install apache to the apache host types using ansible, use the following comm
 
 `ansible-galaxy install geerlingguy.apache -p roles/`
 
-Then, create the **LINK**`apache.yml` playbook:
+Then, create the [apache.yml](https://github.com/drewwbikk/SYS265/blob/main/ansible/roles/apache.yml) playbook:
 
 ```
 ---
@@ -138,7 +138,7 @@ Then, once finished, apache will be installed on the apache host types and can b
 
 ### Chocolatey
 
-Construct a new playbook within the roles directory called **LINK**windows_software.yml.  This is a simple playbook that uses built-in ansible functionality as opposed to a downloaded role.  The list of tasks below will use a module called [https://chocolatey.org/](win_chocolatey) which is a package manager for Windows similar to apt-get or yum that is becoming more popular in enterprises.
+Construct a new playbook within the roles directory called [windows_software.yml](https://github.com/drewwbikk/SYS265/blob/main/ansible/roles/windows_software.yml).  This is a simple playbook that uses built-in ansible functionality as opposed to a downloaded role.  The list of tasks below will use a module called [https://chocolatey.org/](win_chocolatey) which is a package manager for Windows similar to apt-get or yum that is becoming more popular in enterprises.
 
 This playbook will use chocolatey to install windows applications Firefox, 7zip, and Notepad++.
 
