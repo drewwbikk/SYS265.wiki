@@ -100,4 +100,25 @@ Then, once finished, webmin will be installed on the webmin host types and can b
 
 ### Apache
 
+To install apache to the apache host types using ansible, use the following command to get apache:
+
+`ansible-galaxy install geerlingguy.apache -p roles/`
+
+Then, create the **LINK**`apache.yml` playbook:
+
+```
+---
+- name: apache
+  hosts: apache
+  become: true
+  vars:
+    apache_listen_port: 8080
+  roles:
+  - geerlingguy.apache
+```
+
+Execute the playbook with `ansible-playbook -i inventory.txt roles/apache.yml`
+
+Then, once finished, apache will be installed on the apache host types and can be navigated to at `hostname:8080`.
+
 ### Chocolatey
