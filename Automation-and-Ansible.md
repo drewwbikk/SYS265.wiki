@@ -137,3 +137,28 @@ Execute the playbook with `ansible-playbook -i inventory.txt roles/apache.yml`
 Then, once finished, apache will be installed on the apache host types and can be navigated to at `hostname:8080`.
 
 ### Chocolatey
+
+Construct a new playbook within the roles directory called **LINK**windows_software.yml.  This is a simple playbook that uses built-in ansible functionality as opposed to a downloaded role.  The list of tasks below will use a module called [https://chocolatey.org/](win_chocolatey) which is a package manager for Windows similar to apt-get or yum that is becoming more popular in enterprises.
+
+This playbook will use chocolatey to install windows applications Firefox, 7zip, and Notepad++.
+
+```
+---
+- name: install windows applications
+  win_chocolatey:
+    name:
+    - firefox
+    - 7zip
+    - notepadplusplus
+    state: present
+```
+
+To run the playbook, use the following command structure:
+
+`ansible-playbook -i inventory.txt roles/windows_software.yml -u <user[@domain]> --ask-pass`
+
+Ex:
+
+`ansible-playbook -i inventory.txt roles/windows_software.yml -u andrew.bikowicz@andrew.local --ask-pass`
+
+Using chocolatey may take some time. Do not run the command over and over again. If it fails, wait a bit and try again. 
