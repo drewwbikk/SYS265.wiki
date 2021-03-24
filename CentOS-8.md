@@ -10,5 +10,16 @@ Ex:
 
 `nmcli con mod ens192 ipv4.addresses 10.0.5.234/24`
 
+For other network settings, the syntax is similar. 
+
+Gateway: `ipv4.gateway`
+
+DNS: `ipv4.dns` -Note: Make sure to put the DNS server in "quotes."
+
+DHCP: `ipv4.method manual/auto`
+
 Make sure to `systemctl restart NetworkManager` to commit changes!
+
+You can also use `nmcli networking on/off`. However, do not turn networking off when connected to a system remotely. It will terminate the connection and the network will not automatically restart.
+
 
