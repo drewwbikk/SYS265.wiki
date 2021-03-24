@@ -24,4 +24,21 @@ To restart networking, use `systemctl restart NetworkManager`.
 
 You can also use `nmcli networking on/off`. However, do not turn networking off when connected to a system remotely. It will terminate the connection and the network will not automatically restart.
 
+## Cockpit
 
+To use Cockpit (built into CentOS 8), use the following commands: 
+
+```
+sudo yum install cockpit
+sudo systemctl enable --now cockpit.socket
+sudo firewall-cmd --add-service=cockpit --permanent
+sudo firewall-cmd --reload
+```
+
+Click [here](https://github.com/drewwbikk/SYS255/wiki/Linux-Domain-Join) to join a Linux machine to a Windows Domain.
+
+To add domain admins to the sudoers group in linux: add the following line to the sudoers file: 
+
+```
+%DOMAIN.NAME\\domain\ admins ALL=(ALL) ALL
+```
