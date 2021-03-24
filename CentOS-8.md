@@ -18,7 +18,9 @@ DNS: `ipv4.dns` -Note: Make sure to put the DNS server in "quotes."
 
 DHCP: `ipv4.method manual/auto`
 
-Make sure to `systemctl restart NetworkManager` to commit changes!
+To save changes, use `nmcli con up <INTERFACE>`.
+
+To restart networking, use `systemctl restart NetworkManager`.
 
 You can also use `nmcli networking on/off`. However, do not turn networking off when connected to a system remotely. It will terminate the connection and the network will not automatically restart.
 
