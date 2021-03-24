@@ -42,3 +42,28 @@ To add domain admins to the sudoers group in linux: add the following line to th
 ```
 %DOMAIN.NAME\\domain\ admins ALL=(ALL) ALL
 ```
+
+### Adding remote hosts to Cockpit. 
+
+To install the Dashboard feature, use the following commands: 
+
+```
+sudo yum install cockpit-dashboard
+sudo systemctl restart cockpit-socket
+```
+
+In the Dashboard, under servers, click the "Add Server" button and enter the hostname or IP address. Cockpit uses SSH to connect, and will first attempt to use the same credentials for the current server. If those fail, it will prompt for credentials for the remote server. 
+
+## Interesting Terms/Topics
+
+### sudoers
+
+pass
+
+### realm
+
+pass
+
+### pass
+
+pass
