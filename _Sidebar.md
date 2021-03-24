@@ -19,4 +19,6 @@
 [[Git and Secure SSH]]
 
 [[Automation and Ansible]]
+
+[CentOS 8]]
 ***
