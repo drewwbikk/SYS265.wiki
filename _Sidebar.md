@@ -20,5 +20,5 @@
 
 [[Automation and Ansible]]
 
-[CentOS 8]]
+[[CentOS 8]]
 ***
